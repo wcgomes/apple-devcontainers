@@ -1,15 +1,73 @@
-# Apple Dev Container CLI (adevcontainer)
+<p align="center">
+  <img src=".github/assets/readme/hero.png" alt="adevcontainer — dev containers on Apple container" width="960">
+</p>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![CI](https://github.com/wcgomes/apple-devcontainers/actions/workflows/ci.yml/badge.svg)](https://github.com/wcgomes/apple-devcontainers/actions/workflows/ci.yml)
-[![synthetic tests](https://img.shields.io/badge/synthetic%20tests-1279%20passed%2C%200%20skipped-brightgreen)](https://github.com/wcgomes/apple-devcontainers)
-[![downloads](https://img.shields.io/badge/downloads-209%2B-blue.svg)](https://github.com/wcgomes/apple-devcontainers/releases)
+<h1 align="center">adevcontainer</h1>
 
-Native Swift CLI that reads `devcontainer.json` and runs development environments on Apple [`container`](https://github.com/apple/container).
+<p align="center">
+  <strong>Apple Dev Container CLI</strong> — native Swift CLI for <code>devcontainer.json</code> on Apple <a href="https://github.com/apple/container"><code>container</code></a>
+</p>
 
-Use `up` with an existing checkout, or use `clone` to keep the repository in a named volume for faster I/O. Work from your terminal, an AI agent or VS Code.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-8bd5a5" alt="MIT license"></a>
+  <a href="https://github.com/wcgomes/apple-devcontainers/actions/workflows/ci.yml"><img src="https://github.com/wcgomes/apple-devcontainers/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/wcgomes/apple-devcontainers"><img src="https://img.shields.io/badge/synthetic%20tests-1279%20passed%2C%200%20skipped-8bd5a5" alt="Synthetic tests: 1279 passed, 0 skipped"></a>
+  <a href="https://github.com/wcgomes/apple-devcontainers/releases"><img src="https://img.shields.io/badge/downloads-296%2B-8bd5a5" alt="Downloads: 296+"></a>
+  <a href="https://github.com/wcgomes/apple-devcontainers/releases/tag/v0.11.1"><img src="https://img.shields.io/badge/release-v0.11.1-8bd5a5" alt="Latest release: v0.11.1"></a>
+</p>
 
-<img src="assets/adevcontainer.png" alt="adevcontainer start">
+<p align="center">
+  Use <code>up</code> with an existing checkout, or <code>clone</code> to keep the repository in a named volume for faster I/O.<br>
+  Work from your terminal, an AI agent or VS Code.
+</p>
+
+## Features
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src=".github/assets/readme/up.gif" alt="adevcontainer up resolves the devcontainer config, pulls the base image, and creates and starts a container named hello-dev">
+      <h3>From checkout to dev container</h3>
+      Resolve <code>devcontainer.json</code>, pull the image, and start a dev container.
+    </td>
+    <td width="50%" valign="top">
+      <img src=".github/assets/readme/exec.gif" alt="adevcontainer exec opens an interactive shell inside hello-dev and runs whoami, pwd and git --version as vscode in /workspaces/hello-dev">
+      <h3>A real shell inside the container</h3>
+      Open a shell or run a command; workspace and Git credentials are ready.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src=".github/assets/readme/plugin.gif" alt="container dev doctor passes and container dev exec --name hello-dev -- uname -sm prints Linux aarch64 through Apple's container CLI">
+      <h3>Also an Apple container plugin</h3>
+      Every command also works as <code>container dev &lt;command&gt;</code> through Apple's CLI.
+    </td>
+    <td width="50%" valign="top">
+      <img src=".github/assets/readme/lifecycle.gif" alt="adevcontainer stop stops hello-dev and adevcontainer start brings it back to Ready">
+      <h3>Stop and resume</h3>
+      Keep the container between sessions. <code>start</code> brings it back, ready to use.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src=".github/assets/readme/doctor.gif" alt="adevcontainer doctor reports PASS with the container binary path, version 1.8.0, and running status">
+      <h3>Know the runtime is ready</h3>
+      <code>doctor</code> checks Apple <code>container</code> availability, version, and status.
+    </td>
+    <td width="50%" valign="top">
+      <img src=".github/assets/readme/inspect.gif" alt="adevcontainer inspect prints JSON metadata for hello-dev including config path, container id, name, image and labels">
+      <h3>Inspect what is running</h3>
+      See identity, state, labels, and workspace details for a managed container.
+    </td>
+  </tr>
+</table>
+
+### Also nice to have
+
+- **Clone into a volume.** `adevcontainer clone <git-url>` keeps the source in a named volume for faster I/O.
+- **VS Code when you want it.** `--vscode` opens a new window on the remote workspace and gates `postAttachCommand`.
+- **Your Git login.** Automatic host Git credentials, plus SSH agent forwarding for local remotes.
+- **Recovery built in.** In a TTY, edit and retry a broken `devcontainer.json` without starting over.
 
 For implementation details and behavior beyond this quick reference, see the [technical documentation](wiki/index.md).
 
