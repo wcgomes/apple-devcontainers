@@ -13,7 +13,7 @@
   <a href="https://github.com/wcgomes/apple-devcontainers/actions/workflows/ci.yml"><img src="https://github.com/wcgomes/apple-devcontainers/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://github.com/wcgomes/apple-devcontainers"><img src="https://img.shields.io/badge/synthetic%20tests-1279%20passed%2C%200%20skipped-8bd5a5" alt="Synthetic tests: 1279 passed, 0 skipped"></a>
   <a href="https://github.com/wcgomes/apple-devcontainers/releases"><img src="https://img.shields.io/badge/downloads-296%2B-8bd5a5" alt="Downloads: 296+"></a>
-  <a href="https://github.com/wcgomes/apple-devcontainers/releases/tag/v0.11.1"><img src="https://img.shields.io/badge/release-v0.11.1-8bd5a5" alt="Latest release: v0.11.1"></a>
+  <a href="https://github.com/wcgomes/apple-devcontainers/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-8bd5a5" alt="Latest release: v1.0.0"></a>
 </p>
 
 <p align="center">
